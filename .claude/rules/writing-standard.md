@@ -19,6 +19,7 @@ snippets) follow the slide rules, not this standard.
 - 「说不清宁愿不说」: if it cannot be said clearly, cut it; every sentence kept carries its support.
 - 「简单易懂 ≠ 大白话」: plain means short linked sentences in the field's terms, never homemade paraphrase.
 - 「论文不是手册」: a paper is not a manual; no project history, tooling or provenance in the prose.
+- 「论文是一场学术发布会」: a paper is a launch, not a project report, a lab log or a self-audit (D7 to D12).
 
 ## Kings (topic sentences)
 - K1 First sentence names the topic, then its state: a claim, never a label or an announcer.
@@ -116,6 +117,18 @@ snippets) follow the slide rules, not this standard.
   preamble. Across separate parts (introduction, conclusion) restating it is genre.
 - D3 No weaker-specification list beside a result. D4 A limit is a design property, not a verdict.
 - D5 A null is a strong claim. D6 No defensive prose: a qualifier must answer a real logical problem.
+- D7 Build the narrative on the strongest, best-supported result; side results to the appendix or out.
+- D8 Keep only the final logic that holds; narrow a claim only when a result or a source requires it, and
+  state the narrowed claim as the claim; no revision history, no log of what was tried.
+- D9 No hedge the evidence does not require (may, might, perhaps, to some extent, seems; 可能、或许、
+  在一定程度上、似乎); one hedge per claim at most; "associated with" is the claim, not a hedge.
+- D10 No contest on a measure where the work does not lead; a result short of the best is reported by
+  sign, significance, size and scope, never as "fails", "weak" or "fragile".
+- D11 State the design's strengths and the conclusion's scope at the claim; scope is not a hedge.
+- D12 The abstract and the introduction open on the finding and the contribution; the conclusion answers
+  first and ends on the core finding, limitations said once between.
+- Audit a draft for D6 to D12: list each defensive expression, say why by the D6 test, give the smallest
+  revision in the author's own words, terms and paragraph structure; old and new side by side first.
 
 ## Stated in empirical-results-writing.md (hold for all prose; one home)
 - R7 never "effect" or "impact" for own estimates; R8 one name for significance (four phrases).

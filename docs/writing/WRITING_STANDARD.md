@@ -813,6 +813,73 @@ where they are needed. Allow the text to make clear, specific, testable judgment
   the evidence for a king is not a hedge; deleting it is a regression.
 - Why: hedges defending against readers who had not objected had buried the findings.
 
+### The press-conference principle (D7 to D12)
+
+A paper is an academic launch, not a project report, a lab log or a self-audit report
+(「论文是一场学术发布会，而不是项目总结、实验日志或自我审查报告」). D7 to D12 apply it. They work inside every
+other rule of this standard: no claim stronger than its evidence (V1 to V10, C11), no "effect" for an
+association (R7), and a limitation keeps its one home (D2 to D4).
+
+**D7. Build the narrative on the strongest result.** The abstract, the introduction's findings preview,
+the results preamble and the conclusion lead with the work's strongest, best-supported finding, and each
+section's kings serve it. Side results, diagnostics and sensitivity checks go to the appendix (L1) or out.
+- ✗ "We study three outcomes of the policy. The results are mixed."
+- ✓ "Districts that cut class size more saw larger score gains." (Attendance and turnover go to the
+  appendix.)
+
+**D8. Keep only the final logic that holds; do not narrow or withdraw a claim without a reason.** State
+each claim at the strength its evidence carries. Narrow it only when a result or a source requires it,
+and then state the narrowed claim as the claim, not as a retreat. Check a reason offered for softening as
+hard as one offered for strengthening (V8). No revision history and no log of what was tried before the
+final specification.
+- ✗ "Although we set out to show a general gain, we can only claim one for urban districts."
+- ✓ "Urban districts that cut class size saw larger score gains."
+
+**D9. No hedge the evidence does not require.** Words that weaken a claim the evidence supports go: may,
+might, could, perhaps, possibly, to some extent, to a certain degree, somewhat, appears to, seems to,
+arguably; in Chinese drafts 可能、或许、也许、在一定程度上、某种程度上、似乎、大概. One hedge on a claim at most.
+A hedge stays when the evidence is uncertain and the hedge names that uncertainty ("is consistent with"
+for an alternative reading of a sign). "Associated with", in a design that does not identify a cause, is
+the claim itself, not a hedge.
+- ✗ "These results may suggest that smaller classes might, to some extent, be associated with gains."
+- ✓ "Smaller classes are associated with larger score gains (Table 2)."
+
+**D10. No contest on a measure where the work does not lead; a result short of the best is not a
+failure.** Choose the comparisons that answer the paper's question, not every comparison available.
+Report each result by what it is: sign, significance in words, size, scope. Words to check: fails, falls
+short, collapses, falls apart, weak, fragile, merely, unfortunately, shortcoming, does not survive. "Not
+significant" is a result, stated once where the table is read. A weakness found by a new check is told to
+the author; it is not added to the text unless the author asks (a required disclosure stays, D2).
+- ✗ "Unfortunately, the estimate fails to reach significance in rural districts."
+- ✓ "In rural districts the estimate is 0.04 and not significant."
+
+**D11. State the strengths of the design and the scope of the conclusion, plainly.** Say what the design
+does (what it separates, what it holds fixed, what comparison it makes) and where each finding holds
+(population, period, specification). The scope is part of the claim and sits at the claim, in one word or
+one clause (K7). Scope is a statement, not a hedge; a limitation is a property of the design (D4).
+- ✗ "The findings may not generalize and should be interpreted with caution."
+- ✓ "The findings hold for districts that adopted the policy before 2010, the years the data cover."
+
+**D12. Open like a launch; close on the memory point.** The abstract and the introduction state the
+finding and the contribution in their first sentences, with no history of the field first (no "In recent
+years ..."). The introduction's findings preview opens on the finding. The conclusion answers each
+research question first, and its last paragraph restates the core finding and what it changes, not a list
+of caveats; limitations are said once, between.
+
+**Applying D6 to D12 to a draft (the audit).**
+1. List every defensive expression with its location: a concession, a disavowal, a hedge, a contest on a
+   measure where the work does not lead, a failure word, a limitation away from its home, a scope repeated
+   inside its paragraph.
+2. Say why each is defensive, by the D6 test: it pre-empts an objection nobody raised; it gives no fact,
+   number, definition, reason or step that a later sentence uses; deleting it leaves every claim true and
+   no wider than its evidence.
+3. Give the revision: the smallest change that removes the defence, in the author's words, technical
+   terms and paragraph structure.
+4. Keep what passes: a qualifier the author or a reader raised, a sentence that is the evidence for its
+   king, a scope that changes the claim, a disclosure the reader needs (once, in its home), "not
+   significant" as a result.
+5. Old and new side by side first; apply on the author's word.
+
 ---
 
 ## 13. Genre moves
@@ -963,6 +1030,9 @@ listed, not applied. What is specific to prose:
 - [ ] Every number generated and checked; every share shows its two numbers and its denominator.
 - [ ] Each limitation said once, at its home and at the close; findings before ceilings.
 - [ ] Every qualifier passes the defensive-prose test.
+- [ ] The press-conference test (D7 to D12): each part leads with the strongest result; no hedge,
+      contest or failure word the evidence does not require; scope stated at the claim; the abstract
+      and introduction open on the finding and the conclusion ends on it.
 - [ ] Notes say how to read the table; footnotes answer one question.
 - [ ] No banned word, no em dash, in any language of the draft, preambles included.
 - [ ] Citations: one per claim, setting named, verified against the source; every citation has an

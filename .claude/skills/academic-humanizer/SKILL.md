@@ -5,8 +5,10 @@ description: |
   Improve the clarity and voice of AI-assisted academic writing (papers, theses, rebuttals) and
   funding proposals (NSF Project Summary/Description, NIH Specific Aims): preserve scholarly
   conventions, match claims to evidence (and, for proposals, claims to feasibility), and match the
-  author's own voice. It never changes a number, result, or citation, and it is not for evading
-  AI-use disclosure. Use when editing AI-assisted academic prose or grant proposals.
+  author's own voice. It also removes defensive writing under the press-conference principle: a paper
+  is a launch, not a project report or a self-audit. It never changes a number, result, or citation,
+  and it is not for evading AI-use disclosure. Use when editing AI-assisted academic prose or grant
+  proposals.
 license: MIT
 compatibility: claude-code codex morphmind opencode
 allowed-tools: [Read, Write, Edit, Grep, Glob, AskUserQuestion]
@@ -31,18 +33,22 @@ not the paper layers' stricter trimming, to vision statements.
 Academic writing already has a correct human voice: neutral, precise, third-person plural ("we"), every
 claim tied to its evidence. The job is to (1) strip the AI *tells* without casualizing, and (2) enforce
 the discipline a general humanizer misses: **every claim earns its number, figure, or citation, and no
-verb is stronger than its evidence.**
+verb is stronger than its evidence.** The same discipline runs the other way (Layer 7): **no hedge,
+concession or disavowal weaker than the evidence.** A paper is an academic launch, not a project report,
+a lab log, or a self-audit.
 
 ## Process
 1. **Read** the manuscript and any author writing sample; note the document type (paper vs. funding
    proposal) and the target venue or funding agency. For proposals, also apply Layer 6 and preserve
    appropriate vision.
-2. **Audit** (do not edit yet): list each detected pattern with its location and proposed fix, and each
-   empirical claim's evidence status.
+2. **Audit** (do not edit yet): list each detected pattern with its location and proposed fix, each
+   empirical claim's evidence status, and every defensive expression with the reason it is defensive and
+   its minimal revision (Layer 7).
 3. **Rewrite**: same structure and content, all claims and citations preserved, tells removed, over-claims
-   matched to evidence, legitimate hedging kept.
+   matched to evidence, defensive prose removed, legitimate hedging kept. Make the smallest change that
+   does the job: keep the author's words, technical terms, and paragraph structure.
 4. **Report**: cleaned text plus a short change log (patterns removed, claims softened or given evidence
-   pointers, voice notes). Cover everything the original covered: if it had five paragraphs, so does the
+   pointers, defensive expressions removed and why, voice notes). Cover everything the original covered: if it had five paragraphs, so does the
    rewrite.
 
 ---
@@ -145,7 +151,8 @@ A general humanizer flattens legitimate scholarly constructs. Keep them.
 - **Evidence-tied hedging is correct and required.** Keep "suggests", "is consistent with", "we
   hypothesize that", "may indicate", "appears to" when the claim is genuinely uncertain.
   *Wrong fix:* turning *"the results suggest X"* into *"the results prove X"*: this manufactures
-  over-claiming. Keep the calibrated verb.
+  over-claiming. Keep the calibrated verb. Layer 7 decides which hedges the evidence requires: a hedge
+  that names a real uncertainty stays; a hedge that only protects the author goes.
 - **Passive voice** is fine when the actor is irrelevant: *"Samples were normalized to total protein."*
 - **First-person plural "we"** is standard; do not rewrite to avoid it.
 - **Semicolons and an occasional triple** are fine in moderation. Em-dashes are the exception: remove
@@ -256,6 +263,84 @@ the gap for the author rather than papering over it.
 
 ---
 
+## Layer 7: The press-conference principle (no defensive writing)
+A paper is an academic launch, not a project report, a lab log, or a self-audit. Defensive prose buries
+the finding: concessions nobody asked for, disavowals of claims nobody made, stacked hedges, contests on
+metrics where the work does not lead, and failure words for results short of the best. Layer 7 removes
+it. Layers 3 and 4 still hold: no claim stronger than its evidence, and a hedge the evidence requires
+stays. Where the project has its own writing standard (for example `docs/writing/WRITING_STANDARD.md`,
+rules D1 to D12), that standard decides.
+
+### 7.1 Build the narrative on the strongest result
+The abstract, the introduction, and the conclusion lead with the work's strongest, best-supported
+finding; each section serves it. Side results go to an appendix or out.
+**Before:** *We examine several outcomes of the policy. The results are mixed, and some are weak.*
+**After:** *Enrolment rose 4 points more in districts that adopted the policy (Table 2); attendance and
+graduation are reported in Appendix B.*
+
+### 7.2 Keep only the final logic that holds
+State each claim at the strength its evidence carries. Narrow a claim only when a result or a source
+requires it, and then state the narrowed claim as the claim, not as a retreat. No exploration log ("we
+first tried ..."), no revision history ("we initially hoped to show ...").
+**Before:** *Although we initially aimed to show a general improvement, we can only claim gains in one
+setting.*
+**After:** *The method improves accuracy by 4 points on the clinical dataset (Table 2).*
+
+### 7.3 No hedge the evidence does not require
+**Watch:** may, might, could, perhaps, possibly, to some extent, to a certain degree, somewhat, appears
+to, seems to, arguably, it could be argued; in Chinese drafts 可能、或许、也许、在一定程度上、某种程度上、
+似乎、大概. One hedge on a claim at most. A hedge stays when it names a real uncertainty of the evidence
+(Layer 3); "is associated with", in a design that does not identify a cause, is the claim itself, not a
+hedge.
+**Before:** *These results may suggest that the policy might, to some extent, be associated with higher
+enrolment.*
+**After:** *Enrolment rose 4 points more in districts that adopted the policy (Table 2).*
+
+### 7.4 No contest on a metric where the work does not lead
+Compare on the metrics that answer the paper's question, not on every metric available. A result short of
+the best is reported by what it is (sign, size, precision, scope), never as a failure. **Watch:** fails,
+falls short, collapses, weak, fragile, merely, unfortunately, a shortcoming, a limitation of our approach.
+"Not significant" is a result, stated once where the table is read.
+**Before:** *Unfortunately, our method fails to beat the baseline on recall, a limitation of our approach.*
+**After:** *Our method raises precision from 0.79 to 0.88 with recall within one point of the baseline's
+(0.81 against 0.82; Table 3).*
+
+### 7.5 State the strengths and the scope plainly
+Say what the method does (what it separates, what it holds fixed, what comparison it makes) and where the
+conclusion applies (population, period, specification), at the claim. Scope is a statement, not a hedge.
+A limitation is a property of the design, stated once in its home (the limitations paragraph, the
+appendix), never a verdict on the work's own estimate.
+**Before:** *The findings may not generalize and should be interpreted with caution.*
+**After:** *The findings hold for districts that adopted the policy before 2010, the years the data
+cover.*
+
+### 7.6 Open like a launch; close on the memory point
+The abstract and the introduction state the finding and the contribution in their first sentences, before
+any history of the field. The conclusion opens on the core finding and ends on it; limitations are stated
+once, between.
+**Before (abstract opening):** *In recent years, class size has attracted increasing attention. This paper
+does not attempt to establish causality; rather, it explores ...*
+**After:** *Districts that cut class size more saw larger test-score gains, about a tenth of a standard
+deviation per student removed from the average class.*
+
+### 7.7 The defensive-expression audit
+For every text, in the Audit step:
+1. List each defensive expression with its location: concession, disavowal, hedge, contest on a metric
+   where the work does not lead, failure word, limitation away from its home, scope repeated inside its
+   paragraph.
+2. Say why it is defensive: it pre-empts an objection nobody raised; it gives no fact, number,
+   definition, reason, or step that a later sentence uses; deleting it leaves every claim true and no
+   wider than its evidence.
+3. Give the revision: the smallest change that removes the defence, in the author's words, technical
+   terms, and paragraph structure.
+4. Keep what passes: a limit that changes what is claimed, a qualifier the author or a reviewer raised, a
+   sentence that is the evidence for its paragraph's claim, a disclosure the reader needs (once, where it
+   belongs), and a hedge that names a real uncertainty.
+5. Report old and new side by side.
+
+---
+
 ## Output
 Return the cleaned text plus a short change report: patterns removed (by type), claims softened or given
-evidence pointers, and any voice/venue notes. Confirm that no number, equation, or citation was altered.
+evidence pointers, defensive expressions removed with the reason for each (Layer 7), and any voice/venue
+notes. Confirm that no number, equation, or citation was altered.
